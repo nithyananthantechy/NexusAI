@@ -1,0 +1,39 @@
+This my our fixing doccument :
+
+Issue 1:
+    Logo near the work Nexus ai by nitechspakr all place ust need logo not words remove the words and elabrate and showcase the logo its enough
+
+Issue 2 :
+    In the index which means home page mention thing Role based access,Asset discovery,Cost Analsys is bad cards our tool what main feature ai model ,mcp server,agent,security cost analis fine liek unique features need mention home page and add some image and in home add one bot chat visitors hekp reach our team and mention our mail nithyananthan@nitechsaprk.in
+
+Issue 3:
+    The home page the sign button chnage name login button 
+    home page the logo is not visible proper i can able view the work Nexus Ai that al remove showcase the logo clearlu 
+    if visiter clickc learnmore the chat bot in home page assits the visiter reach me 
+    Add some visible images in hoem under visitoeres
+Issue 4:
+    Login page teh logo is visible but not clear and not in proper size also please logo is the brand value
+    And add one more otion in login return home option improve login page design and MFA fetaures its avaible in seting tab but implement live 
+
+
+Issue 5:
+    In the licence tab the licence create option is not please understand like one client need this i need create licence and provide it right days based where the option
+
+Issue 6:
+    In setting you mention the Email alerts live that mentioned must need email alert security and ll things cost breach 
+    Live the High risk alert ,cost breach alert 
+    Live require MFA option also
+    I need one more tap set rules Al model ,agent ,MCP server like example if the ai model reahc tis cost like the api key use this cost send alert liek that and security rules , mcp server rules like thersold setting and add one mor eother excitove dhasboard liek agent running that server or system motniroy how much cpu consume .memory network inbond out bonad same in rule or therosold tab we ste rule this cpu ,memory etc cross 70 % alert it send notifi proper person 
+Issue 7:
+    User management tab is nice but if i tried make new user the user createuon form open on where password and password confirmation placeholder are missing
+    Setting tab also missing to provide change password option and in login add forget password option also ask mail set otp receice otp chcek otp right or worng right proceed opend chnage password form complete wrong says send send resend otp
+    organization creta eorganixzatrion form miss ask admin password and in organization craet add licence tab mapp created lice correct organization and the admi mail and pasword crate automatically create that user licence creation super admin only able craet and mapped organization and this organization tab ony access buy super admina dn the nitechspark org_admin that but teh licence tab access by only superadmin
+
+
+Issue 8:
+
+     In afetr login the tool open om that place also logoi is not visble the word only vislble logo is improtant 
+
+
+Issue 9:
+    In the ai discovery any new discovery must verify that agent,ai model,mcp srver discoveried properly its live and the discoveryai is also lisout te asset section cpu,meory etc in dahsboard 
